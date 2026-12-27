@@ -1,4 +1,4 @@
-# KOBALT HUB
+# KOBALT HUB chỉ dành cho pc
 
 ESP / Chams / Item ESP / Vehicle ESP / Aim Assist / Trigger Bot / Colors cho **KOBALT (Match) / DROPZONE** (universe `10769850944`, place `116409709288055`). Script độc lập, chạy riêng hoặc chạy chung client với `KobaltSkinChanger.luau` không đụng nhau (phím menu, cursor key, file config riêng).
 
