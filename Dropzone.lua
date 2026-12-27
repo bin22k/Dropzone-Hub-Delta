@@ -33,7 +33,7 @@ end
 
 -- ───────────────────────────────────────────────── teleport resurrection ──
 local SELF_FILE = "KobaltHub.luau"
-local SELF_URL = "https://raw.githubusercontent.com/leduymanh678/1/refs/heads/main/KobaltHub.luau"
+local SELF_URL = "https://raw.githubusercontent.com/leduymanh678/Dropzone-Hub-Delta/refs/heads/main/Dropzone.lua"
 local teleportQueued = false
 do
     local ok = pcall(function()
